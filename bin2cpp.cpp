@@ -1,9 +1,9 @@
 /*
 	bin2cpp
+	
+	Copyright (c) 2026 Karen Kharatian (MIT License)
 
-	Copyright (c) 2026 Royal_X (MIT License)
-
- 	https://github.com/RoyalXXX
+ 	https://github.com/KarenKharatian
   	https://royalxxx.itch.io
    	https://sourceforge.net/u/royal-x
 
